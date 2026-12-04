@@ -3,7 +3,7 @@
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
 ## 1) Group & Roles
-- Group members: `Suljhan Sapkota`, `Raman Yadav`, `Nabin Yadav`
+- Group members: `Suljhan Sapkota`, `Raman  Yadav`, `Nabin Yadav`
 - Roles (first half → second half):  
   - Research Lead: `Suljhan` → `Raman `  
   - Discussion Lead: `Raman` → `Nabin`  
