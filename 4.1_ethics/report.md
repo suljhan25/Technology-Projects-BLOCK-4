@@ -11,6 +11,11 @@
 
 ## 1) Case Summary (≤150 words)
 - **Case title:** `**AI Hiring and Age Bias at BrightHire**`
+- - List primary and secondary stakeholders and their interests
+  - Primary*Job Applicants*
+  - Secondary*existing BrightHire Employees & Hiring Managers
+  - BrightHire Clients
+  - UK Regulators & Legal Bodies
 - **One-sentence summary:*BrightHire Ltd. used an AI tool to filter job applications, only to discover it was unfairly pushing aside older workers and career changers because it copied the company's past hiring habits.*  
 - **Key context & facts (bullet points):**
   - Switching to remote work doubled job applications, so BrightHire brought in an AI tool to help recruiters screen CVs faster.This is the reason why they used it.
