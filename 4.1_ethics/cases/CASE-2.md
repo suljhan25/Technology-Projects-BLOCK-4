@@ -29,21 +29,22 @@
  - `CargoMove must decide whether this tracking is fair and legal, or if a less intrusive way can keep drivers safe without spying on them.(The decision)`
 
 ## 2) Stakeholder Analysis
-- `[Stakeholder]` — interests: `[Interest 1]`; concerns: `[Concern 1]`
-- `[Stakeholder]` — interests: `[Interest 1]`; concerns: `[Concern 1]`
-- `[Stakeholder]` — interests: `[Interest 1]`; concerns: `[Concern 1]`
-- `[Stakeholder]` — interests: `[Interest 1]`; concerns: `[Concern 1]`
+- `Delivery Drivers — interests: staying safe on busy London roads, keeping a steady job, and having basic privacy during breaks; concerns: feeling constantly watched, getting unfairly blamed for normal traffic or bathroom stops, and having personal phone data tracked off the clock.`
+- `CargoMove Management — interests: reducing road accidents, lowering fleet insurance costs, and keeping deliveries running smoothly; concerns: rising accident expenses, losing operational visibility, and facing legal fines or union pushback over the tracking app.`
+- `Trade Union Representatives — interests: protecting workers' privacy rights, ensuring fair workplace rules, and holding management to transparent policies; concerns: "mission creep" where a safety tool turns into a secret punishment system, and consent forms hidden in fine print.`
+- `UK Data Regulators (ICO) — interests: enforcing UK GDPR rules so employee monitoring stays fair, clear, and strictly necessary; concerns: employers collecting excessive personal location data or relying on invalid employee consent.`
+-` Customers & London Road Users — interests: receiving packages reliably and sharing safe city streets with delivery vans; concerns: stressed, micromanaged drivers rushing through traffic to avoid automated warnings.`
 
 ## 3) Issues Identified
 - **Legal** (e.g., data protection, discrimination, safety, IP):
-  - `[Legal issue 1]`
-  - `[Legal issue 2]`
+  - `Invalid Consent & Lack of Transparency (UK GDPR): Burying tracking terms inside a long HR update generally fails UK GDPR transparency rules, and employee consent is rarely valid due to the employer-worker power imbalance.`
+  -`Excessive Data Collection & Mission Creep (UK GDPR Article 5): Gathering granular stop and break data to judge driver efficiency—when the stated purpose was road safety—likely breaches data minimisation and purpose limitation requirements.`
 - **Ethical** (e.g., fairness, autonomy, accountability, transparency):  
-  - `[Ethical issue 1]`
-  - `[Ethical issue 2]`
+  - `Dishonest "Function Creep": Introducing an app under the banner of worker safety and then quietly using it to criticize breaks and routes undermines honesty and accountability.`
+  - `Loss of Worker Autonomy & Unfair Scrutiny: Treating brief stops or London traffic delays as signs of poor performance strips drivers of basic workplace dignity and professional judgment.`
 - **Social** (e.g., accessibility, digital divide, public trust):  
-  - `[Social issue 1]`
-  - `[Social issue 2]`
+  - `Breakdown of Workplace Trust: Constant digital surveillance breeds suspicion between management and staff, damaging morale and fueling union disputes.`
+  - `Counterproductive Safety Pressure: Drivers anxious about being flagged for "lingering" or slow routes may rush through busy streets, increasing stress and undermining the very road safety the app was meant to protect.`
 
 ## 4) Evidence from Sources
 > Add brief notes and links. Prefer laws, professional codes, case law, academic articles, and credible news.
