@@ -1,6 +1,6 @@
 # Group Report — Industry Case Analysis
 
-> Fill in every section. Be precise, cite where relevant, and keep it concise.
+> Fill in every section. Be precise, cite where relevant, and keep it concise. 
 
 ## 0) Group & Roles
 - Group members: `Suljhan Sapkota, Raman Yadav, Nabin Yadav`
