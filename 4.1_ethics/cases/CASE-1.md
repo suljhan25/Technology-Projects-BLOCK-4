@@ -2,20 +2,16 @@
 
 > Fill in every section. Be precise, cite where relevant, and keep it concise.
 
-## 0) Group & Roles
+## 1) Group & Roles
 - Group members: `Suljhan Sapkota`, `Raman Yadav`, `Nabin Yadav`
 - Roles (first half → second half):  
   - Research Lead: `Suljhan` → `Raman `  
   - Discussion Lead: `Raman` → `Nabin`  
   - Scribe & Synthesiser: `Nabin` → `Suljhan`
 
-## 1) Case Summary (≤150 words)
+## 2) Case Summary (≤150 words)
 - **Case title:** `**AI Hiring and Age Bias at BrightHire**`
 - - List primary and secondary stakeholders and their interests
-  - Primary*Job Applicants*
-  - Secondary*existing BrightHire Employees & Hiring Managers
-  - BrightHire Clients
-  - UK Regulators & Legal Bodies
 - **One-sentence summary:*BrightHire Ltd. used an AI tool to filter job applications, only to discover it was unfairly pushing aside older workers and career changers because it copied the company's past hiring habits.*  
 - **Key context & facts (bullet points):**
   - Switching to remote work doubled job applications, so BrightHire brought in an AI tool to help recruiters screen CVs faster.This is the reason why they used it.
@@ -23,7 +19,11 @@
   - Over three hiring rounds, HR noticed applicants aged 45 and older were getting lower scores, and a rejected candidate filed a formal complaint. Where HR found the fault.
   - BrightHire must now decide whether to turn off the AI, keep using it with closer human checks, retrain it on fairer data, or try a completely different way to hire.Step to be needed faster.
 -
-
+##2) - Stakeholders
+    Primary**`Job Applicants`
+  - Secondary*`existing BrightHire Employees & Hiring Managers`
+  -` BrightHire Clients`
+  - `UK Regulators & Legal Bodies`
 ## 3) Issues Identified
 - **Legal** (e.g., data protection, discrimination, safety, IP):
 -  Under the UK Equality Act 2010, using a system that disproportionately screens out applicants aged 45+ is unlawful unless justified as a proportionate way to meet a legitimate business goal saving recruiter time does not qualify.(Indirect Age Discrimination)  
